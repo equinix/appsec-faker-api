@@ -1,0 +1,76 @@
+# .NET 8 WebAPI .gitignore
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Visual Studio Code
+.vscode/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+# NuGet Packages folder can be ignored if not using package restore
+#packages/
+
+# Resharper
+*.ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Rider
+.idea/
+*.sln.iml
+
+# dotCover
+*.dotCover
+
+# Azure Pipelines
+.vsts/
+
+# Local test results
+TestResults/
+
+# NCrunch
+*.ncrunch*
+.*crunch*.local.xml
+
+# MSTest
+*.testsettings
+*.vsmdi
+
+# Visual Studio for Mac
+.vscode/
+
+# Others
+*.dbmdl
+*.bak
+*.backup
+*.swp
+*.swo
+*.tmp
+
+# Entity Framework
+*.jfm
+
+# Publish
+publish/
+
+# Coverage
+coverage/
+
+# Secrets
+secrets.json
