@@ -1,0 +1,5 @@
+bin/
+obj/
+
+appsec-fake-api/bin
+appsec-fake-api/obj
