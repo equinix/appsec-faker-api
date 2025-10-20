@@ -5,7 +5,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: appsec-fake-api
+    network_mode: host
     ports:
       - "5005:5005"
     environment:
@@ -17,10 +17,3 @@ services:
       timeout: 10s
       retries: 3
       start_period: 10s
-    volumes:
-      - ./:/src
-
-networks:
-  default:
-    name: appsec-fake-api-network
-    driver: bridge
