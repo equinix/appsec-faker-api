@@ -38,7 +38,7 @@ EXPOSE 5005
 #Copy build artifacts feom build image
 COPY --from=build /app/out /app
 
-RUN chown -R faker:faker /app/ /opt/appdynamics/ /tmp/appd/
+RUN chown -R faker:faker /app/
 WORKDIR  /app
 
 ENTRYPOINT ["tini", "--", "/usr/bin/dotnet", "appsec-fake-api.dll"]
